@@ -1,4 +1,4 @@
-<a href="https://jfcofer.com"><img src="https://jfcofer.com/share.png" alt="A desk drawn in blue ink: a guitar, a laptop, and a cross in the light of a lamp"></a>
+<a href="https://jfcofer.com"><img src="https://jfcofer.com/share.png" alt="A desk drawn in blue ink. A cross stands in the light of a lamp, with a guitar, a laptop, a notebook and a pile of books around it."></a>
 
 # Juan Francisco Fernández
 
