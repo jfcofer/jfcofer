@@ -1,50 +1,15 @@
-<!--
-👋 Hi there, I’m Juan Francisco Fernández — Full-Stack Web Developer
--->
+<a href="https://jfcofer.com"><img src="https://jfcofer.com/share.png" alt="A desk drawn in blue ink: a guitar, a laptop, and a cross in the light of a lamp"></a>
 
-<!-- Badges -->
-[![GitHub followers](https://img.shields.io/github/followers/jfcofer?label=Follow&style=social)](https://github.com/jfcofer)
-![GitHub stars](https://img.shields.io/github/stars/jfcofer?style=social)
+# Juan Francisco Fernández
 
----
+I study computer science at ESPOL in Guayaquil, teach what I have learned, help with the music at church and build software for the people who have to use it.
 
-# 👋 Hello, I’m **Juan Francisco Fernández**
+**Music.** I studied at a music school as a teenager. Now I am building [Diapasón](https://github.com/jfcofer/diapason-tuner-app), an instrument tuner and metronome for Android with its sound engine in Rust. It is in development.
 
-I build **scalable**, **responsive** web applications with a focus on clean code and modern architectures.  
-My expertise spans **backend** APIs to **rich frontend** experiences, delivering end-to-end solutions.
+**Teaching.** I am a teaching assistant: two years in discrete mathematics, now in artificial intelligence. I needed something to teach on, so I am planning Inkwell, an endless notebook for Linux.
 
----
+**Software.** At ITSC I work on the ERP, automation with n8n, mobile apps with Expo and desktop apps for production scales.
 
-## 🚀 Core Skills
+**Studies.** I was a research assistant, simulating networks of farm sensors to detect faults and attacks. My thesis comes next.
 
-| Layer              | Technologies & Frameworks                         |
-| ------------------ | ------------------------------------------------- |
-| **Backend**        | Python · .NET Core · Django · FastAPI             |
-| **Frontend**       | React · Next.js · Flutter · TypeScript · HTML/CSS |
-| **APIs & Data**    | REST · GraphQL · SQL Server · PostgreSQL          |
-| **DevOps**         | Docker · GitHub Actions · Azure · CI/CD           |
-| **Testing & QA**   | pytest · xUnit · Jest · Flutter Test              |
-| **Other**          | Git · OAuth · JWT · WebSockets                    |
-
----
-
-## 📂 Selected Projects
-
-| Project                                            | Description                                      | Tech Stack                          |
-| -------------------------------------------------- | ------------------------------------------------ | ----------------------------------- |
-| [Flutter To-Do App](https://github.com/jfcofer/flutter_bloctuto)  | • Cross-platform mobile tasks                 | Flutter · Dart · SQLite                       |
-| [Image Compressor Online](https://github.com/jfcofer/DMProject-Huffman)  | • Huffman Image Compressor Online                 | React · Python                       |
-| [Statistics Visualization](https://github.com/jfcofer/StatisticsProject-ESPOL)  | • Statistic Project University                        | R        |
-
-_For a full list, visit my [GitHub Repositories](https://github.com/jfcofer?tab=repositories)._
-
----
-
-## 📫 Connect with Me
-
-- 📧 **Email:** [jfrancisco.fernandez.ramos@gmail.com](jfrancisco.fernandez.ramos@gmail.com)  
-- 💼 **LinkedIn:** [linkedin.com/in/juan-fernández-804b16276](https://linkedin.com/in/juan-fernández-804b16276)  
-
----
-
-> “Crafting seamless experiences from server to screen.”  
+The whole desk is at **[jfcofer.com](https://jfcofer.com)**, [también en español](https://jfcofer.com/es). Write to me at [hello@jfcofer.com](mailto:hello@jfcofer.com) or on [LinkedIn](https://www.linkedin.com/in/juan-fern%C3%A1ndez-804b16276).
